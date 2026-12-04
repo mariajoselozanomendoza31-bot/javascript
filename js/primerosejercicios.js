@@ -52,7 +52,7 @@ console.log("La división de " + numero1 + " y " + numero2 + " es: " + (numero1 
  console.log("Nota 1: " + nota1);
  console.log("Nota 2: " + nota2);
  console.log("Nota 3: " + nota3);
- console.log("Nota Media: " + media);*/
+ console.log("Nota Media: " + media);
 
  let nombre=prompt("Nombre Producto");
  let precio=Number(prompt("Precio Unidad"));
@@ -62,3 +62,46 @@ console.log("La división de " + numero1 + " y " + numero2 + " es: " + (numero1 
     console.log("Precio Unidad: " + precio + "€");
     console.log("Cantidad: " + cantidad);
     console.log(" Importe Total: " + (precio*cantidad) + "€");
+    
+    let horas=Number(prompt("Horas introducidas"));
+let minutos=(horas*60);
+let segundos=(minutos*60);
+console.log("=====CONVERSOR DE TIEMPO=====");
+console.log("Horas introducidas: " + horas);
+console.log("Minutos introducidos: " + minutos);
+console.log("Segundos introducidos: " + segundos);
+console.log("====================");
+
+
+const PI=3.1416;
+let radio=Number(prompt("Introduce el radio del círculo"));
+let area=PI*radio**2;
+let perimetro=2*PI*radio;
+console.log("=====CÍRCULO=====");
+console.log("Radio: " + radio +"cm");
+console.log("Área: " + area +"cm²");
+console.log("Perímetro: " + perimetro +"cm");
+
+let cantidad=Number(prompt("Introduce la cantidad de caramelos"));
+let personas=Number(prompt("Introduce el número de personas"));
+let sobrante=cantidad%personas; 
+console.log("=====REPARTO DE CARAMELOS=====");  
+console.log("Cantidad de caramelos: " + cantidad);
+console.log("Número de personas: " + personas);
+console.log("Caramelos sobrantes: " + sobrante);*/
+
+let caja=200;
+let venta1=Number(prompt( "Introduce importe venta1"));
+let venta2=Number(prompt( "Introduce importe venta2"));
+let venta3=Number(prompt( "Introduce importe venta3"));
+let devolucion=Number(prompt("Digame el importe de la devolucion"));
+console.log("El importe de la caja es 200");
+console.log("La primera venta es:"+ venta1);
+console.log("Dinero en caja es:"+ (caja+=venta1));
+console.log("El importe de la caja es 200");
+console.log("La segunda venta venta es:"+ venta2);
+console.log("Dinero en caja es:"+ (caja+=venta2));
+console.log("El importe de la caja es 200");
+console.log("La tercera venta es:"+ venta3);
+console.log("Dinero en caja es:"+ (caja+=venta3));
+console.log("La Devolucion es:" + (caja-=devolucion));
