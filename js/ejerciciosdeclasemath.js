@@ -70,7 +70,7 @@ console.log ("Ejemplo de resultado");
 console.log ("Temperatura de Córdoba:"+temCordoba);
 console.log ("Temperatura de Granada:"+temGranada);
 let diferencia=temCordoba-temGranada;
-console.log("Diferencia:"+Math.abs(diferencia));*/
+console.log("Diferencia:"+Math.abs(diferencia));
 
 let numero1=Math.floor(Math.random()*6+1);
 let numero2=Math.floor(Math.random()*6+1);
@@ -83,6 +83,41 @@ console.log("Primer dado: "+numero3);
 console.log("Puntuacion total;"+(numero1+numero2+numero3));
 console.log("Valor Máximo;"+Math.max(numero1+numero2+numero3));
 console.log("Valor Mínimo;"+Math.min(numero1+numero2+numero3)); 
+
+let plazas=50
+let numerpersonas=Number(prompt("Numero de personas"));
+let numerodeautobuses=Math.ceil(numerpersonas/plazas);
+let numerodeplazasdisponibles=numerodeautobuses*plazas;
+let plazaslibres=numerodeplazasdisponibles-numerpersonas;
+console.log("Numero autobuses: "+ numerodeautobuses);
+console.log("numero plazas Disponibles:"+ numerodeautobuses*plazas);
+console.log("numero plazas libres:"+ plazaslibres);
+console.log("Plazas Totales:"+numerodeplazasdisponibles);
+
+let numerosegundos=Number(prompt("Segundos introducidos"));
+let numerohoras=Math.floor("numerominutos/60");
+let numerominutos=Math.floor("numerosegundos/60");
+let segundosrestantes=segundos%60
+let minutosrestantes=minutos%60
+console.log("numerohoras:"+horas);
+console.log("numerominutos"+minutosrestantes);
+console.log("numerosegundos" +segundosrestantes);*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
