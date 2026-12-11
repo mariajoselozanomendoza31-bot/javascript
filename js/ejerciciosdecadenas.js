@@ -65,7 +65,7 @@ console.log("Introduce frase:"+frase);
 console.log("intruduce palabra sustituir:"+palabrasustituir);
 console.log("nueva palabra:"+nuevapalabra);
 
-console.log(frase.replaceAll(palabrasustituir,nuevapalabra));*/
+console.log(frase.replaceAll(palabrasustituir,nuevapalabra));
 
 let nombre=prompt("introduce el nombre").trim();
 let primerapellido=prompt("Introduce apellido");
@@ -75,6 +75,13 @@ console.log("Introduce 1 apellido:"+primerapellido.charAt(0).toLocaleUpperCase()
 console.log("Introduce 2 apellido:"+segundoapellido.charAt(0).toLocaleUpperCase()+segundoapellido.substring(1).toLocaleLowerCase());
 
 
+let tarjeta=prompt("Introduce número de tarjeta credito");
+let numeroSecreto="*".repeat(12)+tarjeta.slice(-4);
+console.log ("El numero de tarjeta es."+numeroSecreto);
+
+let producto=prompt("Introduce nombre del producto").trim();
+let categoria=prompt("introduce categoria").trim();
+ let cat=categoria.toUpperCase().substring()
 
 
 
@@ -82,5 +89,44 @@ console.log("Introduce 2 apellido:"+segundoapellido.charAt(0).toLocaleUpperCase(
 
 
 
+let nombre=prompt("Nombre del destinatario");
+let tipodeflor=prompt("¿Que tipo de flor es?");
+let precioflor=Number(prompt("¿Que precio tiene cada flor?"));
+let numeroflores=Number(prompt("¿Cuantas flores quiere?"));
+const ENVOLTORIO=2.5;
+let precio=(numeroflores*precioflor+ENVOLTORIO);
+
+console.log(`${nombre.toUpperCase()},${tipodeflor.charAt(0).toUpperCase+tipodeflor.substring(1).toLowerCase()},${precioflor}€,${numeroflores},${ENVOLTORIO},${(numeroflores*precioflor+ENVOLTORIO).toFixed(2)}€
+
+
+`)
+
+let nombre=prompt("Introduce nombre").trim();
+let libro=prompt("Introduce titulo libro").trim();
+let autor=prompt("Introduce nombre autor").trim();
+let paginas=Number(prompt("Introduce número de paginas"));
+let nom=nombre.toUpperCase().substring(0,3);
+let li=libro.toUpperCase().substring(0,3);
+let n1=Math.floor(Math.random()*10);
+let n2=Math.floor(Math.random()*10);
+let n3=Math.floor(Math.random()*10);
+const DURACION=7
+console.log(`
+    ${nom}-${li}-${n1}${n2}${n3}
+
+    
+
+
+${Math.ceil(paginas/DURACION)}
+
+
+    
+    `)*/
+
+
+let respuesta=confirm("¿Deseas continuar?");
+
+console.log(respuesta);
+console.log
 
 
