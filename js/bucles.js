@@ -383,9 +383,18 @@ let palabra = "Javascripr";
 for (let i = 0; i < palabra.length; i++) {
     console.log(`posicion ${i}: ${palabra.charAt(i)}`);
 
-}*/
+}
 
 for(let i =0; i <=100; i +=3) {
 
     console.log(i);
 }
+
+let usuario = Number(prompt("Introduce un numero entero positivo"));
+
+for (let i = 1; i <= usuario; i++) {
+
+    let cuadrado = i * i;
+    let cubo = i * i * i;
+    console.log(`usuario: ${i} | cuadrado: ${cuadrado} | Cubo: ${cubo}`);
+}*/

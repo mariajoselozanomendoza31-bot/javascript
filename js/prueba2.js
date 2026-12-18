@@ -1,8 +1,8 @@
-/*Nombre María José Lozano Mendoza
+{/*Nombre María José Lozano Mendoza
 Fecha:04/12/26
 Módulo:MF0951-Integración de componentes sofware en páginas web
 Unidad:UF1305-Programación con lenguajes de guión en páginas web
-----------------------------------------------------------------------
+----------------------------------------------------------------------}
 
 Solicita el nombre de una persona y el número de pasos que a realizado durante cinco dias.Calcula el total de pasos,
  la media diaria,el mayor y el menor numero de pasos realizados en un dia y la diferencia entre ambos.
